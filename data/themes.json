@@ -1,0 +1,36 @@
+
+[
+  {
+    "id": "classic",
+    "name": "كلاسيكي",
+    "colors": {
+      "red": "#ef4444",
+      "blue": "#3b82f6",
+      "neutral": "#f3f4f6",
+      "assassin": "#1f2937"
+    },
+    "background": "assets/background.png"
+  },
+  {
+    "id": "dark_mode",
+    "name": "ليلي",
+    "colors": {
+      "red": "#b91c1c",
+      "blue": "#1d4ed8",
+      "neutral": "#374151",
+      "assassin": "#000000"
+    },
+    "background": "assets/background_dark.png"
+  },
+  {
+    "id": "desert",
+    "name": "صحراء",
+    "colors": {
+      "red": "#c2410c",
+      "blue": "#0e7490",
+      "neutral": "#fde68a",
+      "assassin": "#451a03"
+    },
+    "background": "assets/background_desert.png"
+  }
+]

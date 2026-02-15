@@ -1,0 +1,24 @@
+
+{
+  "roomId": "cool-tiger-123",
+  "status": "playing",
+  "currentTurn": "red",
+  "scores": {
+    "red": 8,
+    "blue": 8
+  },
+  "board": [
+    { "id": "card-0", "word": "أسد", "type": "red", "revealed": true },
+    { "id": "card-1", "word": "نمر", "type": "blue", "revealed": false },
+    { "id": "card-2", "word": "فيل", "type": "neutral", "revealed": false },
+    { "id": "card-3", "word": "زرافة", "type": "assassin", "revealed": false }
+    // ... 21 more cards
+  ],
+  "players": [
+    { "id": "p1", "name": "Ahmed", "team": "red", "role": "spymaster", "isReady": true },
+    { "id": "p2", "name": "Sara", "team": "blue", "role": "operative", "isReady": true }
+  ],
+  "log": [
+    { "timestamp": 1700000000, "message": "Game started", "type": "info" }
+  ]
+}
